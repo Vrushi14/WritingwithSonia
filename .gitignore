@@ -1,0 +1,17 @@
+# Dependency directories
+node_modules/
+writing-tutorial-business-website/node_modules/
+
+# Build outputs
+dist/
+writing-tutorial-business-website/dist/
+
+# IDEs and OS files
+.idea/
+.vscode/
+.DS_Store
+*.suo
+Thumbs.db
+
+# Local env files
+.env*.local
